@@ -1,0 +1,6 @@
+.github/
+.agents/
+lens.core/
+TargetProjects/
+__pycache__/
+*.pyc
